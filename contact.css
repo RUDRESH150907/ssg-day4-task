@@ -1,0 +1,23 @@
+.container1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding-left:0px; */
+    /* padding-bottom: 90px;; */
+    background-color: antiquewhite;
+    position: sticky;
+    top: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    
+
+}
+body{
+    background: url('solid-navy-blue.avif');
+    background-color: rgb(21, 1, 1);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container2{
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

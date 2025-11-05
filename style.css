@@ -1,0 +1,67 @@
+body{
+    background: url('travel img1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding:0;
+
+}
+/* .box{
+    display: flex;
+    position: fixed;
+}
+.box h1{
+    display: inline-block;
+    font-size: 25px;
+
+}   
+.box ul li{
+    display: inline-block;
+    font-size: small;
+} */
+.container2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:0px;
+    /* padding-bottom: 90px;; */
+    background-color: antiquewhite;
+     position: sticky;
+    top: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}    
+/* .container{
+    position: sticky;
+    top: 0; */
+/* } */
+.nav a{
+    text-decoration: none;
+}
+.container3{
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 100px;
+}
+.container3 b{
+    font-size: 90px;
+
+}
+.button{
+    text-align: center;
+    margin-top: 50px;
+}
+button{
+    background: #f9f7f7;
+    color: #0b0b0b;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+button:hover{
+    background-color: rgb(7, 209, 249);  
+    color: white;  
+}
+a:hover{
+    color: rgb(255, 155, 4);
+}   

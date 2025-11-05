@@ -1,0 +1,65 @@
+.container2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left:20px;
+    /* padding-bottom: 90px;; */
+    background-color: antiquewhite;
+     position: sticky;
+    top: 0;   
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ 
+    
+}
+body{
+    background-image: url('travel img2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.video-container{
+    /* width: 70%; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+    /* overflow: hidden; */
+    /* display: grid; */
+    gap: 10px;
+    /* grid-template-columns: repeat(2, 1fr); */
+}
+/* .child-video{
+    display: flex;
+    justify-content: space-between;
+    
+} */
+button{
+    background: #0b0000;
+    color: #f8f7f7;
+    padding: 5px 10px;
+    border-radius: 30px;
+}
+button:hover{
+    background-color: rgb(7, 176, 249);  
+    color: rgb(16, 0, 0);  
+}
+.video-container{
+    /* width: 50%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 50%; */
+    flex-wrap: wrap;
+    /* overflow: hidden; */
+    /* display: grid; */
+    /* gap: 30px; */
+    /* grid-template-columns: repeat(2, 1fr); */
+    
+}
+.video-item{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+}    
+.container1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
